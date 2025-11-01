@@ -1,0 +1,9 @@
+scikit-learn
+pandas
+imbalanced-learn
+pytesseract
+Pillow
+numpy
+joblib
+streamlit
+feature_extractor
